@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio Eventos</title>
+    <link rel="stylesheet" href="Ej_eventos.css">
+    <script src="Ej_eventos.js" defer></script>
+
+</head>
+
+<body>
+    <section>
+        <article>
+            <h1>Ejercicio 1</h1>
+
+            <p>Control de Eventos
+                1.- Crea una página con un botón y un párrafo.
+                El párrafo debe mostrar el número de
+                veces que se ha pulsado el botón. Utiliza addEventListener()
+                para gestionar los clics y el objeto event para mostrar
+                en la consola el tipo de evento producido</p>
+
+            <div>
+                <p>Contador: 0</p>
+                <input type="button" value="Enviar">
+            </div>
+        </article>
+        <article>
+            <h1>Ejercicio 2</h1>
+
+            <p>
+                Utiliza el código HTML que se facilita a continuación
+                (maquetalo a tu gusto) para
+                crear un script que muestre información de la tecla que
+                pulsa el usuario. La información
+                que debe mostrar por cada tecla es: key,
+                code, repeat, isComposing y
+                target. Averigua que indica cada propiedad y
+                muestra la información de forma clara
+                para un usuario.
+            </p>
+            <div id="informacion-tecla">
+                <h3>Información de la tecla</h3>
+                <p id="tecla-pulsada">
+                    Pulsa cualquier tecla para comenzar...
+                </p>
+            </div>
+
+        </article>
+
+        <article>
+            <h1>Ejercicio 3</h1>
+            <p>Crea un documento HTML con un
+            'section' que en su interior tiene un párrafo y
+                este a su vez, tiene un enlace al campus del instituto.
+                (Maqueta los elementos para que
+                se distingan unos de otros).
+                Todos los elementos mencionados tienen una función
+                asociada al evento click del ratón:
+                <ul>
+                    <li>El section cambiará su color de fondo.
+                    </li>
+                    <li>El párrafo cambiará su anchura.
+                    </li>
+                    <li>El enlace mostrará un panel confirm para
+                        decirle al usuario si se mueve a la
+                        página enlazada o no (es decir, al pulsar el enlace
+                        este no va a la pagina enlazada
+                        a no ser que lo diga el usuario).</li>
+                </ul>
+                <ol>
+                    <li>Prueba la fase de burbuja y la fase de captura
+                        ¿ves la diferencia?
+                    </li>
+                    <li>Con todas las funciones de evento definidas
+                        y asignadas: haz que solo se ejecute
+                        la del enlace.
+                    </li>
+                    <li>Con todas las funciones de evento definidas y
+                        asignadas: haz que solo se ejecute
+                        la del section</li>
+                </ol>
+                </p>
+        </article>
+    </section>
+</body>
+
+</html>

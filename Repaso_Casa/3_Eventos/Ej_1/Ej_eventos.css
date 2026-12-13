@@ -1,0 +1,12 @@
+div {
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 15px;
+}
+
+div p {
+    font-size: 30px;
+    font-weight: bolder;
+}
