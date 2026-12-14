@@ -26,3 +26,24 @@ document.addEventListener("keydown", function (event) {
 });
 //-----------------------------------------------------------------------------
 // Ejercicio 3
+
+const section_container = document.querySelector("article section");
+section_container.addEventListener("click", function (event) {
+    section_container.style.backgroundColor = "red";
+});
+
+const parrafo_section = document.querySelector("section>p");
+parrafo_section.addEventListener("click", function (event) {
+    parrafo_section.style.width = "200px";
+});
+
+const enlace_parrafo = document.querySelector("p > a");
+enlace_parrafo.addEventListener("click",function(event){
+    event.preventDefault();
+    let confirma = confirm("Quieres ir al repositorio? ");
+    if(confirma){
+        window.location.href = enlace_parrafo.href;
+    }
+});
+
+
