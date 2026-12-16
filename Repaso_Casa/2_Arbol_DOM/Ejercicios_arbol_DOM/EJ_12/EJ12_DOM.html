@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 12</title>
+    <script src="EJ12.js" defer></script>
+  </head>
+  <body>
+    <p>
+      12.- Coloca una imagen dentro de un DIV con position: absolute. Crea dos
+      botones: • Al pulsar uno de ellos la imagen debe moverse 5px hacia la
+      derecha de la pantalla. • Al pulsar el otro, la imagen debe moverse 5px
+      hacia la izquierda de la pantalla. Nota: Recuerda la posicion (0,0) de la
+      pagina web al usar top/left/right/bottom
+    </p>
+
+    <p>
+      b) Mejora el ejercicio haciendo que la imagen no pueda salirse de los
+      limites de la pantalla. Nota: realiza el cálculo a ojo, ya aprenderemos a
+      obtener las medidas de la página correctamente.
+    </p>
+    <p>
+      c) Realizar el mismo ejercicio pero esta vez la imagen se moverá hacia la
+      derecha mientras el ratón esté encima de ella. Coloca un botón para
+      resetear los valores de posición de la imagen.
+    </p>
+
+    <style>
+      #caja {
+        position: absolute;
+        left: 0;
+      }
+    </style>
+
+    <div id="caja" style="position: relative; left: 0px">
+      <img src="img.webp" alt="imagen" width="200px" height="250px" />
+    </div>
+    <input type="button" onclick="izquierda()" value="Izquierda" />
+    <input type="button" onclick="centrar()" value="Centrar" />
+    <input type="button" id="derecha" onmouseover="derecha()" value="Derecha" />
+  </body>
+</html>

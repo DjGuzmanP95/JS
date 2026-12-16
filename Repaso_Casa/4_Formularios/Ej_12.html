@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 12</title>
+    <script src="Ej_12.js" defer></script>
+</head>
+<body>
+ 
+    <h1>Formulario - Plantilla</h1>
+    
+<form action=""> 
+    <table>
+        <tr>
+            <td><label for="DNI">DNI</label></td>
+            <td><input type="text" name="DNI" id="DNI"></td>
+        </tr>
+
+        <tr>
+            <td><label for="nombre">Nombre</label></td>
+            <td><input type="text" name="nombre" id="nombre"></td>
+        </tr>
+
+        <tr>
+            <td><label for="apellidos">Apellidos</label></td>
+            <td><input type="text" name="apellidos" id="apellidos"></td>
+        </tr>
+
+        <tr>
+            <td><label for="fecha">Fecha</label></td>
+            <td><input type="text" name="fecha" id="fecha"></td>
+        </tr>
+
+        <tr>
+            <td><label for="web">Web</label></td>
+            <td><input type="text" name="web" id="web"></td>
+        </tr>
+
+        <tr>
+            <td><label for="pass">Contraseña</label></td>
+            <td><input type="password" name="pass" id="pass"></td> 
+        </tr>
+
+        <tr>
+            <td>Sexo</td>
+            <td>
+                <label><input type="radio" name="sexo" value="hombre"> Hombre</label>
+                <label><input type="radio" name="sexo" value="mujer"> Mujer</label>
+                <label><input type="radio" name="sexo" value="otro"> Otro</label>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Aficiones (mínimo 3)</td>
+            <td>
+                <label><input type="checkbox" name="aficiones" value="deporte"> Deporte</label>
+                <label><input type="checkbox" name="aficiones" value="musica"> Música</label>
+                <label><input type="checkbox" name="aficiones" value="cine"> Cine</label>
+                <label><input type="checkbox" name="aficiones" value="lectura"> Lectura</label>
+                <label><input type="checkbox" name="aficiones" value="viajes"> Viajes</label>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="provincia">Provincia</label></td>
+            <td>
+                <select name="provincia" id="provincia">
+                    <option value="">-- Selecciona --</option>
+                    <option value="malaga">Málaga</option>
+                    <option value="sevilla">Sevilla</option>
+                    <option value="granada">Granada</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                <label><input type="checkbox" name="permiso" id="permiso"> Permito el envío de mis datos</label>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                <input type="reset" value="Resetear">
+                <input type="submit" value="Enviar">
+            </td>
+        </tr>
+    </table>
+</form>
+<p> <span><b>Validar:</b></span>
+    <ul>
+        <li> Voy a mirar cada condicion que me indiquen
+            <ul>
+                <li>Si se cumplen -> Error y corta</li>
+            <li>Si no se cumplen -> no hago nada</li>
+            </ul>
+        </li>
+        <li>Cuando todo este ok, YO envio el formulario</li>
+    </ul>
+</p>
+ 
+</body>
+</html>
