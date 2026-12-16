@@ -44,7 +44,10 @@ function validar(evento) {
   }
 
   // Quitamos espacios sobrantes (a la contraseña no se le tocan)
-  [dni, nombre, apellidos, fecha, web].forEach(c => c.value = c.value.trim());
+  const campos = [dni, nombre, apellidos, fecha, web];
+  for (const c of campos) {
+    c.value = c.value.trim();
+  }
 
   // Se revisan en el mismo orden que en pantalla, para que errores[0]
   // sea el primer campo erróneo. "else if" da un solo error por campo.
@@ -97,7 +100,7 @@ function validar(evento) {
   }
 
   // Lista: la primera opción tiene value="" y significa "sin elegir"
-  if (provincia.value === "") {
+  if (provincia.value === provincia.options[0].value) {
     error(provincia, "Selecciona una provincia.");
   }
 

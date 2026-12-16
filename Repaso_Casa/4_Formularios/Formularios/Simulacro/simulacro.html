@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+    <meta charset="UTF-8">
+    <title>Simulacro - Inscripción a un curso</title>
+    <!-- Lo único que se puede añadir en el examen es esta línea -->
+    <script src="simulacro.js" defer></script>
+</head>
+<body>
+    <h1>Inscripción a un curso</h1>
+    <form action="">
+        <p>Nombre: <input type="text" name="nombre"></p>
+        <p>Apellidos: <input type="text" name="apellidos"></p>
+        <p>Usuario: <input type="text" name="usuario"></p>
+        <p>Email: <input type="text" name="email"></p>
+        <p>Contraseña: <input type="password" name="pass"></p>
+        <p>
+            Turno:
+            <label><input type="radio" name="turno" value="mañana"> Mañana</label>
+            <label><input type="radio" name="turno" value="tarde"> Tarde</label>
+        </p>
+        <p>
+            Área:
+            <select name="area">
+                <option value="">-- Selecciona --</option>
+                <option value="web">Web</option>
+                <option value="datos">Datos</option>
+            </select>
+            Curso: <select name="curso"></select>
+        </p>
+        <p>
+            Extras:
+            <label><input type="checkbox" name="extra" value="Libro"> Libro</label>
+            <label><input type="checkbox" name="extra" value="Certificado"> Certificado</label>
+            <label><input type="checkbox" name="extra" value="Tutorías"> Tutorías</label>
+        </p>
+        <p><textarea name="resumen" rows="3" cols="40"></textarea></p>
+        <p>Comentario:<br><textarea name="comentario" rows="4" cols="40"></textarea></p>
+        <input type="button" value="Borrar">
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
